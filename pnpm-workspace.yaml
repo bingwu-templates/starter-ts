@@ -17,7 +17,7 @@ catalog:
   lint-staged: ^17.6.0
   oxfmt: 0.75.0
   oxlint: 1.79.0
-  oxlint-tsgolint: ^7.0.2004
+  oxlint-tsgolint: ^7.0.2009
   publint: ^0.3.25
   simple-git-hooks: ^2.14.0
   tsdown: ^0.23.4
